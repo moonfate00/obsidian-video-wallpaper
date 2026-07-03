@@ -33,11 +33,11 @@
 ### 方法一：BRAT（推荐）
 1. 安装 [BRAT](https://obsidian.md/plugins?id=obsidian42-brat-plugin) 插件
 2. `Cmd+P` → `BRAT: Add a beta plugin for testing`
-3. 输入仓库地址：`https://github.com/<你的用户名>/obsidian-video-wallpaper`
+3. 输入仓库地址：`https://github.com/moonfate00/obsidian-video-wallpaper`
 4. 启用插件
 
 ### 方法二：手动安装
-1. 下载 [最新 Release](https://github.com/<你的用户名>/obsidian-video-wallpaper/releases)
+1. 下载 [最新 Release](https://github.com/moonfate00/obsidian-video-wallpaper/releases)
 2. 解压到 `<vault>/.obsidian/plugins/obsidian-video-wallpaper/`
 3. 重启 Obsidian，在设置 → 第三方插件中启用
 
@@ -115,7 +115,7 @@ obsidian-video-wallpaper/
 
 ```bash
 # 克隆到本地
-git clone https://github.com/<你的用户名>/obsidian-video-wallpaper.git
+git clone https://github.com/moonfate00/obsidian-video-wallpaper.git
 
 # 修改 main.js
 # 无需构建！纯 JS，改完直接复制到 vault 的插件目录即可
