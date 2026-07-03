@@ -1,0 +1,9 @@
+{
+  "id": "obsidian-video-wallpaper",
+  "name": "Video Wallpaper",
+  "version": "2.0.0",
+  "minAppVersion": "1.5.0",
+  "description": "全窗口动态壁纸引擎 — 视频 / 静态图片 / WebGL着色器动效 / 点击火花",
+  "author": "moonfate",
+  "isDesktopOnly": true
+}
